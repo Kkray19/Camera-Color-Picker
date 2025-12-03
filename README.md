@@ -30,5 +30,5 @@ Built with:
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/<your-username>/camera-color-picker-desktop.git
+git clone https://github.com/Kkray19/Camera-Color-Picker.git
 cd camera-color-picker-desktop
